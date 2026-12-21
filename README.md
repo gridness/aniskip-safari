@@ -110,4 +110,4 @@ The checked-in Xcode project needs no generator to build. To regenerate the proj
 
 References: [AniSkip OpenAPI](https://api.aniskip.com/openapi.json), [Anime365 series API example](https://smotret-anime.com/api/series/35641), [translation API example](https://smotret-anime.com/api/translations/6085601). Integration may need updates if Anime365 changes its APIs or player.
 
-Licensed under [MPL-2.0](LICENSE).
+Licensed under [KPLNC-1.0](LICENSE).
